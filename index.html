@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Fajar | Portofolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav">
+    <a href="#home" class="logo">MF<span>.</span></a>
+    <nav id="menu">
+      <a href="#about">Tentang</a>
+      <a href="#skills">Skill</a>
+      <a href="#ppt">Presentasi</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Ganti tema">🌙</button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="hero-text">
+        <p class="hi">Halo, saya</p>
+        <h1>Muhammad Fajar</h1>
+        <p class="role"><span id="typing"></span><span class="cursor">|</span></p>
+        <p class="desc">Mahasiswa D3 Teknik Informatika, Politeknik Indramayu. Suka belajar membuat website dan program.</p>
+        <div class="btns">
+          <a href="#ppt" class="btn primary">Lihat Presentasi</a>
+          <a href="#contact" class="btn ghost">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="avatar" id="avatar" title="Klik saya!">MF</div>
+    </section>
+
+    <section id="about" class="reveal">
+      <h2>Tentang Saya</h2>
+      <div class="cards">
+        <div class="card"><small>Nama</small><b>Muhammad Fajar</b></div>
+        <div class="card"><small>NIM</small><b>2603074</b></div>
+        <div class="card"><small>Kelas</small><b>TI-1C</b></div>
+        <div class="card"><small>Jurusan</small><b>D3 Teknik Informatika</b></div>
+        <div class="card wide"><small>Kampus</small><b>Politeknik Indramayu</b></div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h2>Yang Sedang Saya Pelajari</h2>
+      <div class="chips">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>Python</span><span>React</span><span>Node.js</span><span>MySQL</span>
+      </div>
+    </section>
+
+    <section id="ppt" class="reveal">
+      <h2>Presentasi Saya</h2>
+      <p class="sub">The Use of English Podcasts to Improve Pronunciation and Speaking</p>
+      <div class="slider" id="slider">
+        <img id="slideImg" src="slides/slide-1.jpg" alt="Slide presentasi">
+        <button class="nav-btn prev" id="prev" aria-label="Sebelumnya">‹</button>
+        <button class="nav-btn next" id="next" aria-label="Berikutnya">›</button>
+      </div>
+      <div class="slider-bar">
+        <span id="counter">1 / 9</span>
+        <div class="dots" id="dots"></div>
+        <button class="btn small ghost" id="full">⛶ Layar penuh</button>
+        <a class="btn small primary" href="English_Podcast_Presentation.pptx" download>⬇ Unduh PPT</a>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2>Kontak</h2>
+      <p class="sub">Ada pertanyaan atau ingin berkolaborasi? Hubungi saya.</p>
+      <div class="btns center">
+        <a class="btn wa" href="https://wa.me/62895342921843" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn ig" href="https://instagram.com/mf.kzy" target="_blank" rel="noopener">📷 @mf.kzy</a>
+      </div>
+      <p class="num">WA: 0895342921843</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Muhammad Fajar · TI-1C · Politeknik Indramayu</footer>
+  <button class="icon-btn top" id="top" aria-label="Ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
